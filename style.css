@@ -1,0 +1,21 @@
+body {
+    font-family: sans-serif;
+}
+header {
+    background-color: aqua;
+}
+h1 {
+    text-align: center;
+    color: blueviolet;
+}
+footer {
+  color: blue;
+  font-size: 15px;
+  border: solid red 5px ;
+}
+
+.ssstew {
+    background-color: blue;
+    border: solid red;
+
+}
